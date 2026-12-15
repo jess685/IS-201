@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="theme-color" content="#f4efe5">
+	<title>The Cookie Lab | Scratch Page</title>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+	<header class="site-header">
+		<a class="wordmark" href="#top" aria-label="The Cookie Lab home"><span class="wordmark-icon" aria-hidden="true">✳</span> THE COOKIE LAB</a>
+		<nav class="main-nav" aria-label="Page navigation">
+			<a href="#method">The method</a>
+			<a href="#data">Cookie data</a>
+			<a href="#resume">About me</a>
+		</nav>
+		<a class="game-link" href="cookie-kingdom.html">Play Cookie Kingdom <span aria-hidden="true">↗</span></a>
+	</header>
+
+	<main id="top">
+		<section class="intro section-wrap">
+			<div class="intro-copy">
+				<p class="kicker">A little curiosity, a little butter</p>
+				<h1>Good cookies are<br><em>worth figuring out.</em></h1>
+				<p class="intro-text">A small field guide to the details that turn a humble chocolate-chip cookie into the one you remember: crisp edges, soft centers, and just enough chocolate.</p>
+				<a class="text-link" href="#method">Come into the kitchen <span aria-hidden="true">↓</span></a>
+			</div>
+			<figure class="hero-image">
+				<img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&amp;fit=crop&amp;w=1400&amp;q=85" alt="Freshly baked chocolate chip cookies cooling on a tray" width="1400" height="1000">
+				<figcaption>Batch no. 01 · The chocolate chip classic</figcaption>
+			</figure>
+			<span class="intro-stamp" aria-hidden="true">BAKED<br>WITH<br>CARE</span>
+		</section>
+
+		<section class="method section-wrap" id="method">
+			<div class="section-heading">
+				<p class="kicker">01 / A dependable starting point</p>
+				<h2>The kitchen notes</h2>
+				<p>Good baking is a sequence of small choices. Here’s the order I come back to.</p>
+			</div>
+			<div class="method-layout">
+				<ol class="recipe-steps">
+					<li><span class="step-number">01</span><div><h3>Build the base</h3><p>Cream softened butter with brown and white sugar until fluffy, then beat in an egg and a splash of vanilla.</p></div></li>
+					<li><span class="step-number">02</span><div><h3>Fold, don’t fuss</h3><p>Whisk the dry ingredients separately, then fold them into the butter mixture just until no flour streaks remain.</p></div></li>
+					<li><span class="step-number">03</span><div><h3>Make it your batch</h3><p>Fold in the chocolate and one small extra. The best variations still let the cookie shine:</p>
+						<ul class="mix-ins"><li>Toasted walnuts for a little crunch</li><li>Flaky salt for a sweet-salty finish</li><li>Chopped dark chocolate for puddles</li></ul>
+					</div></li>
+					<li><span class="step-number">04</span><div><h3>Give the dough a pause</h3><p>Chill for at least 30 minutes. Scoop, leave room to spread, and bake at 350°F until the edges are golden.</p></div></li>
+				</ol>
+				<aside class="note-card">
+					<span class="note-icon" aria-hidden="true">✳</span>
+					<p class="note-label">A note from the test kitchen</p>
+					<p class="note-quote">“Pull them out when the middle still looks a little underdone. The tray keeps baking.”</p>
+					<a href="#top" class="small-link">Back to the beginning ↑</a>
+				</aside>
+			</div>
+		</section>
+
+		<section class="film-band" id="watch">
+			<div class="film-copy">
+				<p class="kicker">02 / Watch &amp; learn</p>
+				<h2>See the technique<br>in action.</h2>
+				<p>A good visual guide makes the little details easier to spot, from creaming the butter to knowing when the edges are ready.</p>
+				<a class="film-link" href="https://www.youtube.com/watch?v=rEdl2Uetpvo" target="_blank" rel="noopener noreferrer">Open video on YouTube <span aria-hidden="true">↗</span></a>
+			</div>
+			<div class="video-frame">
+				<iframe src="https://www.youtube-nocookie.com/embed/rEdl2Uetpvo" title="Chocolate chip cookie baking video" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+			</div>
+		</section>
+
+		<section class="data-section section-wrap" id="data">
+			<div class="section-heading data-heading">
+				<p class="kicker">03 / A little data</p>
+				<h2>Weather has a recipe, too.</h2>
+				<p>Explore a live Tableau visualization of storm data. Try selecting marks and changing the view.</p>
+			</div>
+			<div class="tableau-frame">
+				<iframe src="https://public.tableau.com/views/RegionalSampleWorkbook/Storms?:showVizHome=no&amp;:embed=true" title="Interactive Tableau visualization of storm data" loading="lazy" allowfullscreen></iframe>
+			</div>
+			<p class="embed-fallback">Visualization not loading? <a href="https://public.tableau.com/views/RegionalSampleWorkbook/Storms" target="_blank" rel="noopener noreferrer">Open the interactive chart on Tableau Public</a>.</p>
+		</section>
+
+		<section class="resume-section" id="resume">
+			<div class="section-wrap resume-inner">
+				<div class="resume-intro">
+					<p class="kicker">04 / A little about me</p>
+					<h2>Résumé</h2>
+					<p class="resume-name">Jessica Roundy</p>
+					<p class="resume-hint">Brigham Young University · Junior</p>
+				</div>
+				<div class="resume-content">
+					<div class="resume-block"><h3>Education</h3><p><strong>Brigham Young University</strong><br>Information Systems major · Computer Science minor<br>Expected Graduation Date:December 2028</p></div>
+					<div class="resume-block"><h3>Work Experience · 2021–2023</h3><p><strong>Food service and campus roles</strong></p><ul class="resume-list"><li>Dipped Ice Cream</li><li>BYU Catering</li><li>BYU Bakery</li><li>BYU Janitorial Staff</li></ul></div>
+					<div class="resume-block"><h3>Skills &amp; Activities</h3><ul class="resume-list"><li>Python programming</li><li>Spanish speaking</li><li>Piano</li><li>Four years of lacrosse</li></ul></div>
+				</div>
+			</div>
+		</section>
+	</main>
+
+	<footer class="site-footer">
+		<a class="wordmark" href="#top"><span class="wordmark-icon" aria-hidden="true">✳</span> THE COOKIE LAB</a>
+		<span>A scratch page made with curiosity.</span>
+		<a href="cookie-kingdom.html">Visit the Cookie Kingdom app ↗</a>
+	</footer>
+</body>
+</html>
