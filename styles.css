@@ -20,7 +20,7 @@ a { color: inherit; }
 .site-header { display: flex; min-height: 74px; align-items: center; justify-content: space-between; gap: 20px; padding: 0 max(5vw, 24px); border-bottom: 1px solid var(--rule); background: rgb(255 253 248 / 82%); }
 .wordmark { display: inline-flex; align-items: center; gap: 8px; color: var(--ink); font-size: 13px; font-weight: 700; letter-spacing: 1.4px; text-decoration: none; white-space: nowrap; }
 .wordmark-icon { color: var(--coral); font-size: 20px; }
-.main-nav { display: flex; gap: 26px; }
+.main-nav { display: flex; flex-wrap: wrap; gap: 16px 26px; }
 .main-nav a, .game-link { font-size: 13px; font-weight: 600; text-decoration: none; }
 .main-nav a { color: var(--soft-ink); }
 .main-nav a:hover, .small-link:hover, .site-footer a:hover { color: var(--coral); }

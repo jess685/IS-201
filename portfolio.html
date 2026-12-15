@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f6f3eb">
+  <title>Jessica Roundy | Student Profile</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <style>
+    :root { --ink: #263a35; --muted: #64736a; --paper: #f6f3eb; --green: #587565; --line: #ded8cc; font-family: "DM Sans", sans-serif; color: var(--ink); background: var(--paper); }
+    body { min-width: 320px; background: var(--paper); color: var(--ink); font-family: "DM Sans", sans-serif; }
+    .navbar { background: rgb(255 253 248 / 90%); border-bottom: 1px solid var(--line); }
+    .navbar-brand { color: var(--ink); font-size: 15px; font-weight: 700; }
+    .nav-link { color: var(--muted); font-size: 14px; }
+    .nav-link:hover, .nav-link:focus { color: var(--green); }
+    .eyebrow { color: var(--green); font-size: 13px; font-weight: 700; letter-spacing: 1.8px; text-transform: uppercase; }
+    h1, h2 { font-family: "Playfair Display", Georgia, serif; letter-spacing: 0; }
+    h1 { color: var(--ink); }
+    .lead { max-width: 650px; color: var(--muted); line-height: 1.75; }
+    .resume-section { border-top: 1px solid var(--line); }
+    .section-label { color: var(--green); font-size: 13px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; }
+    .resume-copy, .list-group-item { color: var(--muted); font-size: 15px; line-height: 1.7; }
+    .resume-copy strong, .list-group-item strong { color: var(--ink); }
+    .list-group-item { border-color: var(--line); background: transparent; }
+    .date { color: var(--muted); font-size: 13px; white-space: nowrap; }
+    .skill-list { margin: 0; padding: 0; list-style: none; color: var(--ink); font-size: 15px; }
+    .skill-list li { padding: 8px 0; border-bottom: 1px solid var(--line); }
+    .site-footer { color: var(--muted); font-size: 13px; }
+    .site-footer a { color: var(--green); text-decoration-thickness: 1px; text-underline-offset: 4px; }
+    @media (max-width: 575px) { .date { white-space: normal; } }
+  </style>
+</head>
+<body>
+  <nav class="navbar navbar-expand-md" aria-label="Main navigation">
+    <div class="container py-2">
+      <a class="navbar-brand" href="portfolio.html">Jessica Roundy</a>
+      <div class="navbar-nav ms-md-auto flex-row flex-wrap gap-2 gap-md-3">
+        <a class="nav-link" href="#resume">Résumé</a>
+        <a class="nav-link" href="index.html">The Cookie Lab</a>
+        <a class="nav-link" href="cookie-kingdom.html">Cookie Kingdom</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container py-5">
+    <header class="row align-items-end g-4 pb-5 mb-5">
+      <div class="col-lg-9">
+        <p class="eyebrow mb-3">Student profile · Brigham Young University</p>
+        <h1 class="display-2 mb-3">Jessica Roundy</h1>
+        <p class="lead mb-0">Information Systems major with a Computer Science minor. Expected graduation: December 2028.</p>
+      </div>
+    </header>
+
+    <section class="resume-section row g-4 py-5" id="resume" aria-labelledby="resume-title">
+      <div class="col-md-3"><h2 class="section-label" id="resume-title">Education</h2></div>
+      <div class="col-md-9 resume-copy">
+        <p class="mb-1"><strong>Brigham Young University</strong></p>
+        <p class="mb-1">Information Systems major · Computer Science minor</p>
+        <p class="mb-0">Expected December 2028</p>
+      </div>
+    </section>
+
+    <section class="resume-section row g-4 py-5" aria-labelledby="experience-title">
+      <div class="col-md-3"><h2 class="section-label" id="experience-title">Experience</h2></div>
+      <div class="col-md-9">
+        <p class="resume-copy">Local food service and BYU campus positions · 2021–2023</p>
+        <ul class="list-group list-group-flush">
+          <li class="list-group-item d-flex justify-content-between gap-3"><strong>Dipped Ice Cream</strong><span class="date">2021–2023</span></li>
+          <li class="list-group-item d-flex justify-content-between gap-3"><strong>BYU Catering</strong><span class="date">2021–2023</span></li>
+          <li class="list-group-item d-flex justify-content-between gap-3"><strong>BYU Bakery</strong><span class="date">2021–2023</span></li>
+          <li class="list-group-item d-flex justify-content-between gap-3"><strong>BYU Janitorial Staff</strong><span class="date">2021–2023</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="resume-section row g-4 py-5" aria-labelledby="skills-title">
+      <div class="col-md-3"><h2 class="section-label" id="skills-title">Skills &amp; activities</h2></div>
+      <div class="col-md-9">
+        <ul class="skill-list row row-cols-2 row-cols-sm-4 g-3">
+          <li class="col">Python</li>
+          <li class="col">Spanish</li>
+          <li class="col">Piano</li>
+          <li class="col">Four years of lacrosse</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container site-footer py-4 border-top d-flex flex-wrap justify-content-between gap-3">
+    <span>Jessica Roundy · Brigham Young University</span>
+    <span><a href="index.html">Visit The Cookie Lab</a> · <a href="cookie-kingdom.html">Play Cookie Kingdom</a></span>
+  </footer>
+</body>
+</html>
